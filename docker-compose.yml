@@ -1,0 +1,9 @@
+services:
+  whois:
+    image: 
+jinzeyang/whois
+:
+v1.6.0
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
