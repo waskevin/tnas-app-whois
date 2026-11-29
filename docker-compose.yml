@@ -4,3 +4,6 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      PORT: 8043
+    ports:
+      - "10062:8043"
