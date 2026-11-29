@@ -22,10 +22,10 @@ whois 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name whois --restart unless-stopped -e TZ=Asia/Shanghai jinzeyang/whois:v1.6.0
+docker compose up -d
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+whois 是无状态 HTTP API，官方运行端口为 8043；本 TOS 包映射宿主机 10062。默认不使用 host network、privileged 或额外持久化目录。
 
 ## 配置与数据
 
