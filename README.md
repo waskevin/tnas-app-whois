@@ -48,7 +48,7 @@ whois 是无状态 HTTP API，官方运行端口为 8043；本 TOS 包映射宿�
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
-- pp-metadata.json：镜像、版本和架构元数据。
+- app-metadata.json：镜像、版本和架构元数据。
 - docker-compose.yml：基础容器启动示例。
 
 ## 仓库文件说明
