@@ -45,7 +45,6 @@ whois 是无状态 HTTP API，官方运行端口为 8043；本 TOS 包映射宿�
 - 上游：https://github.com/KincaidYang/whois
 - 镜像：https://hub.docker.com/r/jinzeyang/whois
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
